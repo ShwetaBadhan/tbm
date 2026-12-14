@@ -32,8 +32,9 @@
                   <div class="content">
                     <h2 class="info-title">Our Location:</h2>
                     <p align="justify">
-                      Office No. 3, Second Floor, D-185, Phase 8B,<br>
-Industrial Area, Sector 74, Sahibzada Ajit  <br>Singh Nagar  (Mohali), Punjab-160055
+                      Office No. B1, D-185, Phase 8B, <br>
+Industrial Area, Sector 74, Sahibzada Ajit <br>
+Singh Nagar (Mohali)
                     </p>
                   </div>
                 </div>
@@ -56,16 +57,16 @@ Industrial Area, Sector 74, Sahibzada Ajit  <br>Singh Nagar  (Mohali), Punjab-16
                 <div class="social-icon-list wow fadeInUp" data-wow-delay=".8s">
                   <h2 class="info-title">Follow Us:</h2>
                   <div class="social-icon">
-                    <a href="javascript:void(0)"
+                    <a href="https://www.facebook.com/thebossmedia.in/" target="_blank"
                       ><i class="fab fa-facebook-f"></i
                     ></a>
-                    <a href="javascript:void(0)"
-                      ><i class="fab fa-twitter"></i
+                    <a href="https://www.instagram.com/thebossmedia.official/" target="_blank"
+                      ><i class="fab fa-instagram"></i
                     ></a>
-                    <a href="javascript:void(0)"
-                      ><i class="fab fa-vimeo-v"></i
+                    <a href="https://www.linkedin.com/company/thebossmedia/" target="_blank"
+                      ><i class="fab fa-linkedin"></i
                     ></a>
-                    <a href="javascript:void(0)"
+                    <a href="https://in.pinterest.com/thebossmediadigital/" target="_blank"
                       ><i class="fab fa-pinterest-p"></i
                     ></a>
                   </div>
