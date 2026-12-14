@@ -45,7 +45,9 @@
                             <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
                             <div class="content">
                                 <p>Location</p>
-                                <h3 class="title">Office No. 3, Second Floor, D-185, Phase 8B, Industrial Area, Sector 74, Sahibzada Ajit Singh Nagar (Mohali)</h3>
+                                <h3 class="title">Office No. B1, D-185, Phase 8B,
+Industrial Area, Sector 74, Sahibzada Ajit
+Singh Nagar (Mohali)</h3>
                             </div>
                         </div>
                     </div>
