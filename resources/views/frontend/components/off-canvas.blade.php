@@ -18,9 +18,8 @@
               </div>
             </div>
             <p class="text d-none d-xl-block">
-              Developing personalized charity journeys to increase donor
-              satisfaction strengthen community trust and expand our
-              humanitarian by global philanthropic.
+              The Boss Media is a digital solutions company helping businesses build, grow, and strengthen their online presence. We bring together technology, creativity, SEO, and digital marketing to deliver solutions that make a real difference. 
+                                
             </p>
             <div class="mobile-menu fix"></div>
             <div class="off-contact-info">
@@ -28,18 +27,20 @@
               <div class="contact-details">
                 <span class="sub-info">Phone</span>
                 <p>
-                  <a href="tel:+2085550112">+208-555-0112</a>
+                  <a href="tel:+917657999786">+91-7657999786</a>
                 </p>
               </div>
               <div class="contact-details">
                 <span class="sub-info">Email</span>
                 <p>
-                  <a href="mailto:bixoo@gmail.com">bixoo@gmail.com</a>
+                  <a href="mailto:info@thebossmedia.co.in">info@thebossmedia.co.in</a>
                 </p>
               </div>
               <div class="contact-details">
                 <span class="sub-info">Location</span>
-                <p>Elgin St. Celina, NY 10299</p>
+                <p>Office No. 3, Second Floor, D-185, Phase 8B,
+Industrial Area, Sector 74, Sahibzada Ajit
+Singh Nagar (Mohali), Punjab-160055</p>
               </div>
             </div>
           </div>
