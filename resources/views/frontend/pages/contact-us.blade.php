@@ -111,7 +111,7 @@ Singh Nagar (Mohali)</h3>
                     </div>
                     <div class="col-lg-6 wow fadeInUp" data-wow-delay=".3s">
                         <div class="google-map-items">
-                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.263792104758!2d76.68356267466059!3d30.710983686685093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fefaaa4a7fc21%3A0xf66a04b4a94e20ac!2sProsperity%20Square!5e0!3m2!1sen!2sin!4v1788503233283!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.2639801170913!2d76.6861746!3d30.710978400000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fef4142bedf75%3A0x617f4b2724963ebf!2sThe%20Boss%20Media!5e0!3m2!1sen!2sin!4v1797251067611!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                         </div>
                     </div>
                 </div>
